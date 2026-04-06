@@ -1,0 +1,4 @@
+ Database: restaurant_db
+ Table: categories
+----
+INSERT INTO `categories` (`Id`, `Name`, `IsActive`) VALUES (NULL, 'Breakfast', '1');
